@@ -1,0 +1,19 @@
+# Core
+torch>=2.12.0
+transformers>=4.36.0
+ultralytics>=8.1.0
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+Pillow>=9.5.0,<10.0.0
+
+# GUI
+customtkinter>=5.2.0
+
+# PDF
+pdf2image>=1.16.0
+
+# Tools
+trdg>=1.8.0
+jiwer>=3.0.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
