@@ -1,0 +1,124 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Environments
+.env
+.envrc
+.env.local
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Visual Studio Code
+.vscode/
+tempCodeRunnerFile.py
+
+# PyCharm / JetBrains
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# ============================================
+# Project-specific: Data & Models (large files)
+# ============================================
+# Keep folder structure, but ignore contents
+data/ocr_dataset/*
+!data/ocr_dataset/.gitkeep
+
+assets/models/yolo/*
+!assets/models/yolo/.gitkeep
+
+assets/models/trocr/*
+!assets/models/trocr/.gitkeep
+
+weights/*
+!weights/.gitkeep
+
+# ============================================
+# Project-specific: Runtime artifacts
+# ============================================
+res/*
+!res/.gitkeep
+
+ImgFiles/*
+!ImgFiles/.gitkeep
+
+debug_folder/*
+!debug_folder/.gitkeep
+
+# ============================================
+# Project-specific: Compiled application
+# ============================================
+output/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ============================================
+# Secrets & credentials
+# ============================================
+*.pem
+*.key
+*.secret
+secrets/
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Temporary files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
